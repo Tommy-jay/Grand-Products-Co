@@ -1,0 +1,1194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grand Products Company Limited — Luxury Living, Quality Appliances, Trusted Brands</title>
+<meta name="description" content="Grand Products Company Limited — Apapa, Lagos. Authorized franchise distributor of premium furniture, electronics, home appliances and generators. Westpoint, Hyundai, Ligne Roset, Loewe and more.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --walnut: #5A3E2B;
+    --walnut-deep: #432E20;
+    --beige: #F5F1EA;
+    --beige-warm: #EDE6D8;
+    --gold: #C8A24A;
+    --gold-soft: #D9BD7D;
+    --white: #FFFFFF;
+    --charcoal: #1E1E1E;
+    --charcoal-soft: rgba(30,30,30,0.66);
+
+    --serif: "Fraunces", Georgia, serif;
+    --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+    --maxw: 1240px;
+    --edge: clamp(20px, 5vw, 64px);
+  }
+
+  *{ margin:0; padding:0; box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+    *{ animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important; scroll-behavior:auto !important; }
+  }
+
+  body{
+    font-family: var(--sans);
+    background: var(--beige);
+    color: var(--charcoal);
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+
+  img{ max-width:100%; display:block; }
+  a{ color:inherit; text-decoration:none; }
+  button{ font-family:inherit; cursor:pointer; border:none; background:none; }
+  ul{ list-style:none; }
+
+  :focus-visible{
+    outline: 2px solid var(--gold);
+    outline-offset: 3px;
+  }
+
+  .wrap{
+    max-width: var(--maxw);
+    margin: 0 auto;
+    padding: 0 var(--edge);
+  }
+
+  .eyebrow{
+    font-family: var(--sans);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    display:inline-flex;
+    align-items:center;
+    gap: 0.6em;
+  }
+  .eyebrow::before{
+    content:"";
+    width: 22px;
+    height: 1px;
+    background: currentColor;
+    opacity:0.55;
+  }
+
+  h1,h2,h3{
+    font-family: var(--serif);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    line-height: 1.05;
+  }
+
+  /* ============ NAV ============ */
+  .nav{
+    position: fixed;
+    top:0; left:0; right:0;
+    z-index: 500;
+    background: rgba(245,241,234,0);
+    transition: background .4s ease, box-shadow .4s ease, padding .3s ease;
+    padding: 26px 0;
+  }
+  .nav.is-scrolled{
+    background: rgba(245,241,234,0.92);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 1px 0 rgba(30,30,30,0.08);
+    padding: 14px 0;
+  }
+  .nav-inner{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+  }
+  .brand-mark{
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: 1.18rem;
+    letter-spacing: 0.01em;
+    color: var(--walnut-deep);
+    display:flex;
+    align-items:baseline;
+    gap:8px;
+  }
+  .brand-mark .dot{ color: var(--gold); font-size:1rem; }
+  .nav-links{
+    display:flex;
+    gap: 2.1rem;
+    font-size: 0.84rem;
+    font-weight: 500;
+    color: var(--charcoal);
+  }
+  .nav-links a{
+    position:relative;
+    padding-bottom:4px;
+  }
+  .nav-links a::after{
+    content:"";
+    position:absolute;
+    left:0; bottom:0;
+    width:0%; height:1px;
+    background: var(--gold);
+    transition: width .25s ease;
+  }
+  .nav-links a:hover::after{ width:100%; }
+  .nav-cta{
+    display:flex; align-items:center; gap:14px;
+  }
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    padding: 0.85em 1.6em;
+    border-radius: 2px;
+    transition: transform .25s ease, background .25s ease, color .25s ease, border-color .25s ease;
+    white-space:nowrap;
+  }
+  .btn-gold{
+    background: var(--gold);
+    color: var(--walnut-deep);
+  }
+  .btn-gold:hover{ background: var(--gold-soft); transform: translateY(-1px); }
+  .btn-outline-dark{
+    border: 1px solid rgba(30,30,30,0.3);
+    color: var(--charcoal);
+  }
+  .btn-outline-dark:hover{ border-color: var(--charcoal); background: rgba(30,30,30,0.04); }
+  .btn-outline-light{
+    border: 1px solid rgba(255,255,255,0.45);
+    color: var(--white);
+  }
+  .btn-outline-light:hover{ border-color: var(--white); background: rgba(255,255,255,0.08); }
+  .btn-white{
+    background: var(--white);
+    color: var(--walnut-deep);
+  }
+  .btn-white:hover{ background: var(--gold-soft); color:var(--walnut-deep); transform: translateY(-1px); }
+
+  .nav-toggle{
+    display:none;
+    width: 34px; height: 34px;
+    flex-direction:column;
+    justify-content:center;
+    gap:6px;
+  }
+  .nav-toggle span{
+    height:1px; width:100%;
+    background: var(--charcoal);
+  }
+
+  /* ============ HERO ============ */
+  .hero{
+    position:relative;
+    min-height: 100vh;
+    display:flex;
+    align-items:flex-end;
+    overflow:hidden;
+    background: var(--walnut-deep);
+  }
+  .hero-bg{
+    position:absolute;
+    inset:0;
+    background-image: url('https://images.unsplash.com/photo-1616137422495-1e9e46e2aa77?q=80&w=1800&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center 38%;
+    animation: heroZoom 24s ease-in-out infinite alternate;
+  }
+  @keyframes heroZoom{
+    from{ transform: scale(1); }
+    to{ transform: scale(1.08); }
+  }
+  .hero-veil{
+    position:absolute; inset:0;
+    background: linear-gradient(180deg, rgba(40,27,17,0.35) 0%, rgba(40,27,17,0.30) 40%, rgba(33,22,14,0.86) 100%);
+  }
+  .hero-inner{
+    position:relative;
+    z-index:2;
+    width:100%;
+    padding-bottom: clamp(56px, 8vw, 96px);
+    padding-top: 140px;
+  }
+  .hero-eyebrow{ color: var(--gold-soft); margin-bottom: 22px; opacity:0; animation: fadeUp .9s ease .15s forwards; }
+  .hero h1{
+    color: var(--beige);
+    font-size: clamp(2.6rem, 6.6vw, 5.4rem);
+    max-width: 14ch;
+    opacity:0;
+    animation: fadeUp 1s ease .3s forwards;
+  }
+  .hero h1 em{
+    font-style: italic;
+    color: var(--gold-soft);
+    font-weight:500;
+  }
+  .hero-sub{
+    margin-top: 26px;
+    color: rgba(245,241,234,0.78);
+    font-size: clamp(1rem, 1.3vw, 1.18rem);
+    max-width: 38ch;
+    font-weight:400;
+    opacity:0;
+    animation: fadeUp 1s ease .5s forwards;
+  }
+  .hero-actions{
+    margin-top: 40px;
+    display:flex;
+    gap:16px;
+    flex-wrap:wrap;
+    opacity:0;
+    animation: fadeUp 1s ease .68s forwards;
+  }
+  @keyframes fadeUp{
+    from{ opacity:0; transform: translateY(18px); }
+    to{ opacity:1; transform: translateY(0); }
+  }
+  .scroll-cue{
+    position:absolute;
+    left: var(--edge);
+    bottom: 26px;
+    z-index:2;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    color: rgba(245,241,234,0.55);
+    font-size: 0.72rem;
+    letter-spacing: 0.18em;
+    text-transform:uppercase;
+  }
+  .scroll-cue .line{
+    width:1px; height:34px;
+    background: rgba(245,241,234,0.4);
+    position:relative;
+    overflow:hidden;
+  }
+  .scroll-cue .line::after{
+    content:"";
+    position:absolute;
+    top:-100%; left:0;
+    width:100%; height:100%;
+    background: var(--gold);
+    animation: scrollLine 2.2s ease-in-out infinite;
+  }
+  @keyframes scrollLine{
+    0%{ top:-100%; }
+    50%{ top:100%; }
+    100%{ top:100%; }
+  }
+
+  /* ============ SECTION SCAFFOLDING ============ */
+  section{ position:relative; }
+  .section-pad{ padding: clamp(72px, 11vw, 132px) 0; }
+  .section-label{
+    color: var(--gold);
+  }
+  .section-label.on-dark{ color: var(--gold-soft); }
+
+  /* ============ ABOUT ============ */
+  .about{ background: var(--beige); }
+  .about-grid{
+    display:grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: clamp(40px, 6vw, 90px);
+    align-items:center;
+  }
+  .about-copy h2{
+    font-size: clamp(1.9rem, 3.4vw, 2.7rem);
+    color: var(--walnut-deep);
+    margin: 18px 0 24px;
+    max-width: 16ch;
+  }
+  .about-copy p{
+    color: var(--charcoal-soft);
+    font-size: 1.04rem;
+    max-width: 46ch;
+    margin-bottom: 16px;
+  }
+  .about-points{
+    margin-top: 28px;
+    display:grid;
+    gap: 14px;
+  }
+  .about-points li{
+    display:flex;
+    gap: 12px;
+    font-size: 0.94rem;
+    color: var(--charcoal);
+    align-items:flex-start;
+  }
+  .about-points li::before{
+    content:"";
+    width:6px; height:6px;
+    margin-top:8px;
+    background: var(--gold);
+    flex-shrink:0;
+    transform: rotate(45deg);
+  }
+  .about-media{
+    position:relative;
+  }
+  .about-media img{
+    width:100%;
+    aspect-ratio: 4/5;
+    object-fit:cover;
+  }
+  .about-media .swatch-strip{
+    position:absolute;
+    left: -28px;
+    bottom: -28px;
+    background: var(--white);
+    padding: 16px;
+    box-shadow: 0 18px 40px rgba(30,30,30,0.14);
+    display:flex;
+    gap:10px;
+  }
+  .swatch{
+    width: 30px; height: 30px;
+  }
+  .swatch-strip .label{
+    font-size: 0.62rem;
+    letter-spacing: 0.1em;
+    text-transform:uppercase;
+    color: var(--charcoal-soft);
+    align-self:center;
+    margin-left:6px;
+    max-width: 9ch;
+    line-height:1.3;
+  }
+
+  /* ============ BRANDS ============ */
+  .brands{ background: var(--white); }
+  .brands-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    flex-wrap:wrap;
+    gap: 20px;
+    margin-bottom: 50px;
+  }
+  .brands-head h2{
+    font-size: clamp(1.7rem, 3vw, 2.3rem);
+    color: var(--walnut-deep);
+    margin-top: 14px;
+  }
+  .brands-head p{
+    max-width: 30ch;
+    color: var(--charcoal-soft);
+    font-size: 0.95rem;
+  }
+  .brand-grid{
+    display:grid;
+    grid-template-columns: repeat(4, 1fr);
+    border: 1px solid rgba(30,30,30,0.1);
+  }
+  .brand-cell{
+    aspect-ratio: 16/9;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border: 1px solid rgba(30,30,30,0.1);
+    margin: -1px;
+    transition: background .25s ease, transform .25s ease;
+    padding: 14px;
+  }
+  .brand-cell span{
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: clamp(0.95rem, 1.6vw, 1.25rem);
+    letter-spacing: 0.02em;
+    color: var(--charcoal);
+    opacity: 0.72;
+    transition: opacity .25s ease, color .25s ease;
+    text-align:center;
+  }
+  .brand-cell:hover{
+    background: var(--beige);
+  }
+  .brand-cell:hover span{
+    opacity:1;
+    color: var(--walnut-deep);
+  }
+
+  /* ============ CATEGORIES ============ */
+  .categories{ background: var(--beige-warm); }
+  .cat-head{ margin-bottom: 50px; max-width: 50ch; }
+  .cat-head h2{
+    font-size: clamp(1.9rem, 3.4vw, 2.7rem);
+    color: var(--walnut-deep);
+    margin-top: 14px;
+  }
+  .cat-grid{
+    display:grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+  }
+  .cat-card{
+    position:relative;
+    border-radius: 3px;
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
+    background: var(--walnut);
+    min-height: 420px;
+  }
+  .cat-card .cat-img-wrap{
+    flex: 1 1 auto;
+    position:relative;
+    overflow:hidden;
+    min-height: 260px;
+  }
+  .cat-card img{
+    position:absolute; inset:0;
+    width:100%; height:100%;
+    object-fit:cover;
+    object-position: center;
+    transition: transform .6s ease;
+    display:block;
+  }
+  .cat-card:hover img{ transform: scale(1.06); }
+  .cat-card .cat-img-wrap::after{
+    content:"";
+    position:absolute; inset:0;
+    background: linear-gradient(180deg, rgba(20,14,9,0.0) 40%, rgba(20,14,9,0.75) 100%);
+    pointer-events:none;
+  }
+  .cat-card-body{
+    position:relative;
+    padding: 22px 22px 26px;
+    z-index:2;
+    color: var(--beige);
+    background: var(--walnut-deep);
+  }
+  .cat-card-body .num{
+    font-size: 0.7rem;
+    letter-spacing: 0.16em;
+    color: var(--gold-soft);
+    display:block;
+    margin-bottom:10px;
+  }
+  .cat-card-body h3{
+    font-size: 1.32rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+  .cat-card-body p{
+    font-size: 0.85rem;
+    color: rgba(245,241,234,0.78);
+    max-width: 22ch;
+  }
+
+  /* ============ SHOWROOM GALLERY ============ */
+  .showroom{ background: var(--walnut-deep); color: var(--beige); }
+  .showroom .eyebrow{ color: var(--gold-soft); }
+  .showroom-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    flex-wrap:wrap;
+    gap:20px;
+    margin-bottom: 46px;
+  }
+  .showroom-head h2{
+    font-size: clamp(1.9rem, 3.4vw, 2.7rem);
+    margin-top:14px;
+    color: var(--beige);
+  }
+  .showroom-head p{
+    color: rgba(245,241,234,0.62);
+    max-width: 30ch;
+    font-size: 0.95rem;
+  }
+  .gallery-grid{
+    display:grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 220px);
+    gap: 14px;
+  }
+  .gallery-grid figure{
+    margin:0;
+    position:relative;
+    overflow:hidden;
+    border-radius: 2px;
+    cursor: zoom-in;
+  }
+  .gallery-grid img{
+    width:100%; height:100%;
+    object-fit:cover;
+    transition: transform .5s ease;
+  }
+  .gallery-grid figure:hover img{ transform: scale(1.07); }
+  .gallery-grid figure::after{
+    content: "+";
+    position:absolute;
+    top:14px; right:14px;
+    width:30px; height:30px;
+    border-radius:50%;
+    background: rgba(20,14,9,0.55);
+    color: var(--gold-soft);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size: 1.1rem;
+    opacity:0;
+    transition: opacity .25s ease;
+  }
+  .gallery-grid figure:hover::after{ opacity:1; }
+  .g-span-2{ grid-column: span 2; }
+  .g-row-2{ grid-row: span 2; }
+
+  /* lightbox */
+  .lightbox{
+    position:fixed; inset:0;
+    background: rgba(15,10,6,0.92);
+    z-index: 1000;
+    display:none;
+    align-items:center;
+    justify-content:center;
+    padding: 5vh 5vw;
+  }
+  .lightbox.is-open{ display:flex; }
+  .lightbox img{
+    max-width: 100%;
+    max-height: 88vh;
+    border-radius: 2px;
+  }
+  .lightbox-close{
+    position:absolute;
+    top: 28px; right: clamp(20px,5vw,64px);
+    color: var(--beige);
+    font-size: 1.6rem;
+    width:44px; height:44px;
+    display:flex; align-items:center; justify-content:center;
+    border: 1px solid rgba(245,241,234,0.3);
+    border-radius:50%;
+  }
+  .lightbox-close:hover{ border-color: var(--gold); color: var(--gold); }
+
+  /* ============ TRUST ============ */
+  .trust{ background: var(--beige); }
+  .trust-head{ max-width: 46ch; margin-bottom: 50px; }
+  .trust-head h2{
+    font-size: clamp(1.9rem, 3.4vw, 2.7rem);
+    color: var(--walnut-deep);
+    margin-top:14px;
+  }
+  .trust-grid{
+    display:grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1px;
+    background: rgba(30,30,30,0.12);
+    border: 1px solid rgba(30,30,30,0.12);
+  }
+  .trust-card{
+    background: var(--beige);
+    padding: 30px 22px;
+    transition: background .25s ease;
+  }
+  .trust-card:hover{ background: var(--white); }
+  .trust-icon{
+    width: 38px; height:38px;
+    margin-bottom: 20px;
+    color: var(--walnut);
+  }
+  .trust-card h3{
+    font-family: var(--sans);
+    font-weight: 700;
+    font-size: 0.92rem;
+    letter-spacing: 0.01em;
+    margin-bottom: 8px;
+    color: var(--charcoal);
+  }
+  .trust-card p{
+    font-size: 0.82rem;
+    color: var(--charcoal-soft);
+    line-height:1.5;
+  }
+
+  /* ============ LOCATION ============ */
+  .location{ background: var(--white); }
+  .loc-grid{
+    display:grid;
+    grid-template-columns: 0.95fr 1.05fr;
+    gap: clamp(36px, 5vw, 70px);
+  }
+  .loc-copy h2{
+    font-size: clamp(1.9rem, 3.4vw, 2.5rem);
+    color: var(--walnut-deep);
+    margin: 14px 0 26px;
+  }
+  .loc-item{
+    display:flex;
+    gap: 16px;
+    padding: 18px 0;
+    border-top: 1px solid rgba(30,30,30,0.1);
+  }
+  .loc-item:last-of-type{ border-bottom: 1px solid rgba(30,30,30,0.1); }
+  .loc-icon{
+    width: 20px; flex-shrink:0;
+    color: var(--gold);
+    margin-top: 2px;
+  }
+  .loc-item h4{
+    font-family: var(--sans);
+    font-weight:600;
+    font-size: 0.84rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--charcoal-soft);
+    margin-bottom: 4px;
+  }
+  .loc-item p, .loc-item a{
+    font-size: 1rem;
+    color: var(--charcoal);
+  }
+  .loc-item a:hover{ color: var(--walnut); }
+  .loc-ctas{
+    display:flex;
+    gap: 14px;
+    margin-top: 28px;
+    flex-wrap:wrap;
+  }
+  .map-frame{
+    position:relative;
+    border-radius: 3px;
+    overflow:hidden;
+    min-height: 360px;
+    border: 1px solid rgba(30,30,30,0.1);
+  }
+  .map-frame iframe{
+    width:100%; height:100%;
+    min-height: 360px;
+    border:0;
+    filter: grayscale(15%) contrast(1.02);
+  }
+
+  /* ============ CTA BANNER ============ */
+  .cta-banner{
+    background:
+      linear-gradient(120deg, rgba(67,46,32,0.92), rgba(67,46,32,0.78)),
+      url('https://images.unsplash.com  /photo-1556911220-bff31c812dba?q=80&w=1800&auto=format&fit=crop') center/cover;
+    color: var(--beige);
+    text-align:center;
+  }
+  .cta-banner .wrap{
+    padding: clamp(70px,10vw,110px) var(--edge);
+  }
+  .cta-banner .eyebrow{
+    color: var(--gold-soft);
+    justify-content:center;
+  }
+  .cta-banner .eyebrow::before{ display:none; }
+  .cta-banner h2{
+    font-size: clamp(2rem, 4.4vw, 3.1rem);
+    max-width: 22ch;
+    margin: 20px auto 36px;
+  }
+  .cta-banner .hero-actions{ justify-content:center; opacity:1; animation:none; }
+
+  /* ============ FOOTER ============ */
+  footer{ background: var(--walnut-deep); color: rgba(245,241,234,0.75); }
+  .footer-top{
+    display:grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1.1fr;
+    gap: 40px;
+    padding: 70px 0 50px;
+    border-bottom: 1px solid rgba(245,241,234,0.12);
+  }
+  .footer-brand .brand-mark{ color: var(--beige); margin-bottom:16px; }
+  .footer-brand p{
+    font-size: 0.88rem;
+    color: rgba(245,241,234,0.55);
+    max-width: 32ch;
+    line-height:1.6;
+  }
+  .footer-col h4{
+    font-family: var(--sans);
+    font-size: 0.76rem;
+    letter-spacing: 0.14em;
+    text-transform:uppercase;
+    color: var(--gold-soft);
+    margin-bottom: 18px;
+  }
+  .footer-col ul{ display:grid; gap:10px; }
+  .footer-col a{
+    font-size: 0.88rem;
+    color: rgba(245,241,234,0.7);
+    transition: color .2s ease;
+  }
+  .footer-col a:hover{ color: var(--gold-soft); }
+  .footer-social{ display:flex; gap:12px; margin-top:6px; }
+  .footer-social a{
+    width:36px; height:36px;
+    border:1px solid rgba(245,241,234,0.22);
+    border-radius:50%;
+    display:flex; align-items:center; justify-content:center;
+  }
+  .footer-social a:hover{ border-color: var(--gold-soft); }
+  .footer-bottom{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding: 26px 0;
+    font-size: 0.78rem;
+    color: rgba(245,241,234,0.45);
+    flex-wrap:wrap;
+    gap: 10px;
+  }
+
+  /* ============ FLOATING ACTIONS ============ */
+  .floating-actions{
+    position:fixed;
+    right: 22px;
+    bottom: 22px;
+    z-index: 600;
+    display:flex;
+    flex-direction:column;
+    gap: 12px;
+  }
+  .fab{
+    width: 54px; height:54px;
+    border-radius:50%;
+    display:flex; align-items:center; justify-content:center;
+    box-shadow: 0 10px 26px rgba(30,30,30,0.28);
+    transition: transform .2s ease;
+  }
+  .fab:hover{ transform: translateY(-2px) scale(1.04); }
+  .fab-whatsapp{ background: #25D366; color:#fff; }
+  .fab-call{ background: var(--gold); color: var(--walnut-deep); }
+  .fab svg{ width:24px; height:24px; }
+
+  /* ============ MOBILE MENU ============ */
+  .mobile-menu{
+    position:fixed;
+    inset:0;
+    background: var(--beige);
+    z-index: 450;
+    display:flex;
+    flex-direction:column;
+    padding: 100px var(--edge) 40px;
+    transform: translateX(100%);
+    transition: transform .35s ease;
+  }
+  .mobile-menu.is-open{ transform: translateX(0); }
+  .mobile-menu a{
+    font-family: var(--serif);
+    font-size: 1.7rem;
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(30,30,30,0.1);
+    color: var(--walnut-deep);
+  }
+  .mobile-menu .mm-ctas{
+    margin-top: auto;
+    display:flex;
+    flex-direction:column;
+    gap: 14px;
+  }
+
+  /* ============ RESPONSIVE ============ */
+  @media (max-width: 980px){
+    .about-grid, .loc-grid{ grid-template-columns: 1fr; }
+    .about-media{ order:-1; }
+    .cat-grid{ grid-template-columns: repeat(2,1fr); }
+    .brand-grid{ grid-template-columns: repeat(2,1fr); }
+    .gallery-grid{ grid-template-columns: repeat(2,1fr); grid-template-rows: repeat(3,180px); }
+    .trust-grid{ grid-template-columns: repeat(2,1fr); }
+    .footer-top{ grid-template-columns: 1fr 1fr; gap: 34px; }
+  }
+  @media (max-width: 760px){
+    .nav-links{ display:none; }
+    .nav-cta .btn-outline-dark{ display:none; }
+    .nav-toggle{ display:flex; }
+    .hero h1{ max-width: none; }
+    .about-media .swatch-strip{ left: 16px; bottom: 16px; }
+    .gallery-grid{ grid-template-columns: 1fr 1fr; grid-template-rows: repeat(4, 160px); }
+    .g-span-2{ grid-column: span 2; }
+    .trust-grid{ grid-template-columns: 1fr; }
+    .footer-top{ grid-template-columns: 1fr; padding: 56px 0 40px; }
+    .footer-bottom{ flex-direction:column; align-items:flex-start; }
+    .cat-grid{ grid-template-columns: 1fr; }
+    .brand-grid{ grid-template-columns: repeat(2,1fr); }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<nav class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a href="#top" class="brand-mark">Grand Products <span class="dot">·</span> Co.</a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#brands">Brands</a>
+      <a href="#categories">Products</a>
+      <a href="#showroom">Showroom</a>
+      <a href="#location">Visit Us</a>
+    </div>
+    <div class="nav-cta">
+      <a href="#location" class="btn btn-outline-dark">Get a Quote</a>
+      <a href="tel:+2348032031268" class="btn btn-gold">Contact Us</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about">About</a>
+  <a href="#brands">Brands</a>
+  <a href="#categories">Products</a>
+  <a href="#showroom">Showroom</a>
+  <a href="#location">Visit Us</a>
+  <div class="mm-ctas">
+    <a href="tel:+2348032031268" class="btn btn-gold">Call 0803 203 1268</a>
+    <a href="#location" class="btn btn-outline-dark">Get a Quote</a>
+  </div>
+</div>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero-bg"></div>
+  <div class="hero-veil"></div>
+  <div class="wrap hero-inner">
+    <div class="hero-eyebrow eyebrow">Apapa, Lagos — Authorized Distributor</div>
+    <h1>Luxury living, <em>built</em> to last.</h1>
+    <p class="hero-sub">Premium furniture, electronics, home appliances and generators — wholesale and retail, backed by the world's most trusted brands.</p>
+    <div class="hero-actions">
+      <a href="#categories" class="btn btn-gold">Explore Products</a>
+      <a href="#location" class="btn btn-outline-light">Contact Us</a>
+    </div>
+  </div>
+  <div class="scroll-cue"><span>Scroll</span><span class="line"></span></div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about section-pad" id="about">
+  <div class="wrap about-grid">
+    <div class="about-copy">
+      <div class="eyebrow section-label">Who We Are</div>
+      <h2>A name Lagos has trusted for premium home and lifestyle brands.</h2>
+      <p>Grand Products Company Limited is a wholesale and retail distributor of premium consumer electronics, household appliances, furniture, and real estate services, based in Apapa, Lagos.</p>
+      <p>As an authorized franchise partner for some of the world's most respected names, we bring international quality and design to homes and businesses across Nigeria — with the trust, legacy, and reliability of a distributor that's built its name on doing things properly.</p>
+      <ul class="about-points">
+        <li>Authorized franchise holder for global furniture, electronics and appliance brands</li>
+        <li>Wholesale and retail supply for homes, businesses, and large-scale projects</li>
+        <li>Real estate services rooted in the same standard of trust and quality</li>
+      </ul>
+    </div>
+    <div class="about-media">
+      <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?q=80&w=1200&auto=format&fit=crop" alt="Premium furniture showroom display" loading="lazy">
+      <div class="swatch-strip" aria-hidden="true">
+        <span class="swatch" style="background:#5A3E2B"></span>
+        <span class="swatch" style="background:#C8A24A"></span>
+        <span class="swatch" style="background:#F5F1EA;border:1px solid #e3dccd"></span>
+        <span class="swatch" style="background:#1E1E1E"></span>
+        <span class="label">Materials we build trust on</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BRANDS ============ -->
+<section class="brands section-pad" id="brands">
+  <div class="wrap">
+    <div class="brands-head">
+      <div>
+        <div class="eyebrow section-label">Authorized Partner</div>
+        <h2>Brands we carry</h2>
+      </div>
+      <p>A curated portfolio of global names in furniture, electronics, appliances and power — chosen for quality that lasts.</p>
+    </div>
+    <div class="brand-grid">
+      <div class="brand-cell"><span>WESTPOINT</span></div>
+      <div class="brand-cell"><span>XPER</span></div>
+      <div class="brand-cell"><span>LOEWE</span></div>
+      <div class="brand-cell"><span>LIGNE ROSET</span></div>
+      <div class="brand-cell"><span>HYUNDAI</span></div>
+      <div class="brand-cell"><span>GIBSON</span></div>
+      <div class="brand-cell"><span>OMAHA</span></div>
+      <div class="brand-cell"><span>ELEMAX</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CATEGORIES ============ -->
+<section class="categories section-pad" id="categories">
+  <div class="wrap">
+    <div class="cat-head">
+      <div class="eyebrow section-label">What We Offer</div>
+      <h2>Everything your home and business needs, in one place.</h2>
+    </div>
+    <div class="cat-grid">
+      <div class="cat-card">
+        <div class="cat-img-wrap">
+          <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=900&q=80&fit=crop&auto=format" alt="Furniture and home decor" loading="lazy">
+        </div>
+        <div class="cat-card-body">
+          <span class="num">Furniture &amp; Decor</span>
+          <h3>Furniture &amp; Home Decor</h3>
+          <p>Sofas, dining sets, and statement pieces from premium global brands.</p>
+        </div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-img-wrap">
+          <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=900&q=80&fit=crop&auto=format" alt="Consumer electronics" loading="lazy">
+        </div>
+        <div class="cat-card-body">
+          <span class="num">Electronics</span>
+          <h3>Electronics</h3>
+          <p>TVs, sound systems and smart devices built for everyday living.</p>
+        </div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-img-wrap">
+          <img src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=900&q=80&fit=crop&auto=format" alt="Home appliances" loading="lazy">
+        </div>
+        <div class="cat-card-body">
+          <span class="num">Appliances</span>
+          <h3>Home Appliances</h3>
+          <p>Refrigeration, cooking and laundry appliances made to perform daily.</p>
+        </div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-img-wrap">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=900&q=80&fit=crop&auto=format" alt="Generators and power solutions" loading="lazy">
+        </div>
+        <div class="cat-card-body">
+          <span class="num">Power</span>
+          <h3>Generators</h3>
+          <p>Reliable power solutions for homes, offices and industrial sites.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SHOWROOM ============ -->
+<section class="showroom section-pad" id="showroom">
+  <div class="wrap">
+    <div class="showroom-head">
+      <div>
+        <div class="eyebrow section-label on-dark">Take a Look Inside</div>
+        <h2>Our showroom</h2>
+      </div>
+      <p>A glimpse of the displays, finishes and interiors waiting for you in Apapa.</p>
+    </div>
+    <div class="gallery-grid" id="galleryGrid">
+      <figure class="g-span-2 g-row-2"><img src="https://images.unsplash.com/photo-1616137422495-1e9e46e2aa77?q=80&w=1200&auto=format&fit=crop" alt="Showroom interior with furniture display" loading="lazy"></figure>
+      <figure><img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?q=80&w=800&auto=format&fit=crop" alt="Furniture display detail" loading="lazy"></figure>
+      <figure><img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?q=80&w=800&auto=format&fit=crop" alt="Living room furniture set" loading="lazy"></figure>
+      <figure><img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?q=80&w=800&auto=format&fit=crop" alt="Modern lounge seating" loading="lazy"></figure>
+      <figure><img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=800&auto=format&fit=crop" alt="Dining set display" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close preview">&times;</button>
+  <img src="" alt="" id="lightboxImg">
+</div>
+
+<!-- ============ TRUST ============ -->
+<section class="trust section-pad">
+  <div class="wrap">
+    <div class="trust-head">
+      <div class="eyebrow section-label">Why Choose Us</div>
+      <h2>Built on trust, backed by brands.</h2>
+    </div>
+    <div class="trust-grid">
+      <div class="trust-card">
+        <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 2 4 6v6c0 5 3.5 8 8 10 4.5-2 8-5 8-10V6l-8-4z"/></svg>
+        <h3>Authorized Franchise Partner</h3>
+        <p>Officially licensed to distribute the global brands we carry.</p>
+      </div>
+      <div class="trust-card">
+        <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+        <h3>Premium Global Brands</h3>
+        <p>A curated portfolio chosen for craftsmanship and reliability.</p>
+      </div>
+      <div class="trust-card">
+        <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 21V10l9-6 9 6v11"/><path d="M9 21v-7h6v7"/></svg>
+        <h3>Trusted in Lagos Market</h3>
+        <p>A familiar name to homes and businesses across the city.</p>
+      </div>
+      <div class="trust-card">
+        <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="7" width="18" height="13" rx="1.5"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+        <h3>Wholesale &amp; Retail</h3>
+        <p>Flexible supply for individual homes and large-scale projects.</p>
+      </div>
+      <div class="trust-card">
+        <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+        <h3>Years of Experience</h3>
+        <p>Decades of industry knowledge behind every recommendation.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LOCATION ============ -->
+<section class="location section-pad" id="location">
+  <div class="wrap loc-grid">
+    <div class="loc-copy">
+      <div class="eyebrow section-label">Visit the Showroom</div>
+      <h2>Come see it in person.</h2>
+
+      <div class="loc-item">
+        <svg class="loc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s7-7.5 7-13a7 7 0 1 0-14 0c0 5.5 7 13 7 13z"/><circle cx="12" cy="9" r="2.5"/></svg>
+        <div>
+          <h4>Address</h4>
+          <p>28 Wharf Road, Apapa, Lagos, Nigeria</p>
+        </div>
+      </div>
+      <div class="loc-item">
+        <svg class="loc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <div>
+          <h4>Phone</h4>
+          <a href="tel:+2348032031268">0803 203 1268</a>
+        </div>
+      </div>
+      <div class="loc-item">
+        <svg class="loc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+        <div>
+          <h4>Socials</h4>
+          <a href="http://www.grandproductscompany.com" target="_blank" rel="noopener">www.grandproductscompany.com</a>
+        </div>
+      </div>
+
+      <div class="loc-ctas">
+        <a href="tel:+2348032031268" class="btn btn-gold">Click to Call</a>
+        <a href="https://wa.me/2348032031268" target="_blank" rel="noopener" class="btn btn-outline-dark">Chat on WhatsApp</a>
+      </div>
+    </div>
+    <div class="map-frame">
+      <iframe
+        src="https://www.google.com/maps?q=28+Wharf+Road,+Apapa,+Lagos,+Nigeria&output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Map to Grand Products Company Limited, 28 Wharf Road, Apapa, Lagos">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA BANNER ============ -->
+<section class="cta-banner">
+  <div class="wrap">
+    <div class="eyebrow">Ready When You Are</div>
+    <h2>Visit our showroom or contact us today for premium home solutions.</h2>
+    <div class="hero-actions">
+      <a href="#location" class="btn btn-gold">Contact Us</a>
+      <a href="https://wa.me/2348032031268" target="_blank" rel="noopener" class="btn btn-white">Get a Quote</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap footer-top">
+    <div class="footer-brand">
+      <a href="#top" class="brand-mark">Grand Products <span class="dot" style="color:#C8A24A">·</span> Co.</a>
+      <p>Wholesale and retail distributor of premium furniture, electronics, home appliances and real estate services, based in Apapa, Lagos.</p>
+      <div class="footer-social">
+        <a href="#" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 9h3V6h-3a4 4 0 0 0-4 4v3H7v3h3v6h3v-6h3l1-3h-4v-2a1 1 0 0 1 1-1z"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.6" fill="currentColor"/></svg></a>
+        <a href="#" aria-label="WhatsApp"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 11.5a8.5 8.5 0 1 1-3.8-7.1L21 3l-1.2 4a8.5 8.5 0 0 1 1.2 4.5z"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#brands">Brands</a></li>
+        <li><a href="#categories">Products</a></li>
+        <li><a href="#showroom">Showroom</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Categories</h4>
+      <ul>
+        <li><a href="#categories">Furniture &amp; Decor</a></li>
+        <li><a href="#categories">Electronics</a></li>
+        <li><a href="#categories">Home Appliances</a></li>
+        <li><a href="#categories">Generators</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:+2348032031268">0803 203 1268</a></li>
+        <li><a href="https://wa.me/2348032031268" target="_blank" rel="noopener">WhatsApp Us</a></li>
+        <li><a href="#location">28 Wharf Road, Apapa, Lagos</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© <span id="year"></span> Grand Products Company Limited. All rights reserved.</span>
+    <span>Designed for premium living.</span>
+  </div>
+</footer>
+
+<!-- ============ FLOATING ACTIONS ============ -->
+<div class="floating-actions">
+  <a href="https://wa.me/2348032031268" target="_blank" rel="noopener" class="fab fab-whatsapp" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.5 0-10 4.5-10 10 0 1.77.46 3.45 1.27 4.92L2 22l5.27-1.38A9.96 9.96 0 0 0 12.04 22c5.5 0 10-4.5 10-10s-4.5-10-10-10zm0 18.2c-1.55 0-3.04-.42-4.33-1.2l-.31-.18-3.13.82.84-3.05-.2-.32A8.18 8.18 0 0 1 3.84 12c0-4.52 3.68-8.2 8.2-8.2s8.2 3.68 8.2 8.2-3.68 8.2-8.2 8.2zm4.5-6.13c-.25-.12-1.45-.71-1.68-.8-.22-.08-.39-.12-.55.12-.16.25-.63.8-.78.96-.14.16-.29.18-.53.06-.25-.12-1.05-.39-2-1.24-.74-.66-1.24-1.47-1.39-1.72-.14-.25-.02-.39.11-.51.12-.12.25-.31.37-.47.12-.16.16-.27.25-.45.08-.18.04-.33-.04-.45-.08-.12-.55-1.33-.76-1.82-.2-.47-.41-.41-.55-.41-.14 0-.31-.02-.47-.02-.16 0-.43.06-.66.31-.22.25-.86.84-.86 2.04 0 1.2.88 2.37 1 2.53.12.16 1.69 2.58 4.1 3.52 2.4.94 2.4.63 2.84.59.43-.04 1.45-.59 1.65-1.16.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.47-.27z"/></svg>
+  </a>
+  <a href="tel:+2348032031268" class="fab fab-call" aria-label="Call us">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+  </a>
+</div>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Sticky nav background on scroll
+  const nav = document.getElementById('nav');
+  const onScroll = () => {
+    if (window.scrollY > 40) nav.classList.add('is-scrolled');
+    else nav.classList.remove('is-scrolled');
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // Mobile menu
+  const navToggle = document.getElementById('navToggle');
+  const mobileMenu = document.getElementById('mobileMenu');
+  navToggle.addEventListener('click', () => {
+    const isOpen = mobileMenu.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', isOpen);
+  });
+  mobileMenu.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => {
+      mobileMenu.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded', false);
+    });
+  });
+
+  // Lightbox
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightboxImg');
+  const lightboxClose = document.getElementById('lightboxClose');
+  document.querySelectorAll('#galleryGrid figure img').forEach(img => {
+    img.parentElement.addEventListener('click', () => {
+      lightboxImg.src = img.src.replace(/w=\d+/, 'w=1600');
+      lightboxImg.alt = img.alt;
+      lightbox.classList.add('is-open');
+    });
+  });
+  const closeLightbox = () => lightbox.classList.remove('is-open');
+  lightboxClose.addEventListener('click', closeLightbox);
+  lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLightbox(); });
+</script>
+
+</body>
+</html>
